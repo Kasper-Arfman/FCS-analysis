@@ -1,5 +1,5 @@
 # FCS analysis
-Fluorescence Correlation Spectroscopy analysis code belonging to the PhD thesis: Combine and Conquer: Auxin Reponse Factor Multimers Anchoring Nucleotides.
+Fluorescence Correlation Spectroscopy analysis code belonging to my PhD thesis: Combine and Conquer: Auxin Reponse Factor Multimers Anchoring Nucleotides.
 
 Install the dependencies using 
 ```Python
